@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="18" viewBox="0 0 840 18" fill="none">
+  <style>
+    .pearl { transform-origin: 420px 9px; animation: pearlPulse 4.6s ease-in-out infinite; }
+    .dotL { animation: dotGlow 3.8s ease-in-out infinite; }
+    .dotR { animation: dotGlow 3.8s ease-in-out infinite 1.9s; }
+    @keyframes pearlPulse { 0%, 100% { transform: scale(1); opacity: 0.95; } 50% { transform: scale(1.22); opacity: 1; } }
+    @keyframes dotGlow { 0%, 100% { opacity: 0.55; } 50% { opacity: 1; } }
+  </style>
+  <defs>
+    <linearGradient id="divGradD" x1="0" y1="9" x2="840" y2="9" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4e8fa6" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#69b3cc" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#a598d8" stop-opacity="0.75"/>
+      <stop offset="78%" stop-color="#dfa0bf" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#dfa0bf" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <line x1="20" y1="9" x2="392" y2="9" stroke="url(#divGradD)" stroke-width="1.4" stroke-linecap="round"/>
+  <circle class="dotL" cx="408" cy="9" r="2.1" fill="#7ec2d8"/>
+  <circle class="pearl" cx="420" cy="9" r="3.4" fill="#1e2738" stroke="#b6a6e6" stroke-width="1.3"/>
+  <circle class="dotR" cx="432" cy="9" r="2.1" fill="#e6a6c6"/>
+  <line x1="448" y1="9" x2="820" y2="9" stroke="url(#divGradD)" stroke-width="1.4" stroke-linecap="round"/>
+</svg>
