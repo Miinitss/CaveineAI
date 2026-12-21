@@ -8,9 +8,15 @@
       0% { transform: translateX(420px); }
       100% { transform: translateX(0px); }
     }
+    @keyframes shimmerSweep {
+      0% { transform: translateX(-320px) skewX(-22deg); opacity: 0; }
+      20% { opacity: 1; }
+      80% { opacity: 1; }
+      100% { transform: translateX(1080px) skewX(-22deg); opacity: 0; }
+    }
     @keyframes glowDrift {
-      0%, 100% { opacity: 0.72; transform: scale(1); }
-      50% { opacity: 1; transform: scale(1.08); }
+      0%, 100% { opacity: 0.6; transform: scale(0.95); }
+      50% { opacity: 1; transform: scale(1.14); }
     }
     @keyframes ringSpinCW {
       from { transform: rotate(0deg); }
@@ -20,66 +26,60 @@
       from { transform: rotate(360deg); }
       to { transform: rotate(0deg); }
     }
-    @keyframes haloBreath {
-      0%, 100% { transform: scale(0.96); opacity: 0.55; }
-      50% { transform: scale(1.14); opacity: 0.14; }
+    @keyframes sonarHalo {
+      0% { transform: scale(0.94); opacity: 0.72; }
+      85%, 100% { transform: scale(1.48); opacity: 0; }
     }
     @keyframes emblemFloat {
-      0%, 100% { transform: translateY(-6.5px); }
-      50% { transform: translateY(6.5px); }
+      0%, 100% { transform: translateY(-8px); }
+      50% { transform: translateY(8px); }
     }
     @keyframes starTwinkle {
-      0%, 100% { opacity: 0.22; transform: scale(0.72) rotate(0deg); }
-      50% { opacity: 1; transform: scale(1.22) rotate(14deg); }
+      0%, 100% { opacity: 0.16; transform: scale(0.65) rotate(0deg); }
+      50% { opacity: 1; transform: scale(1.32) rotate(18deg); }
     }
     @keyframes bubbleRise1 {
-      0% { transform: translateY(24px) translateX(0px); opacity: 0; }
-      22% { opacity: 0.9; }
-      78% { opacity: 0.65; }
-      100% { transform: translateY(-86px) translateX(8px); opacity: 0; }
+      0% { transform: translateY(28px) translateX(0px); opacity: 0; }
+      20% { opacity: 0.95; }
+      80% { opacity: 0.78; }
+      100% { transform: translateY(-112px) translateX(10px); opacity: 0; }
     }
     @keyframes bubbleRise2 {
-      0% { transform: translateY(22px) translateX(0px); opacity: 0; }
-      26% { opacity: 0.85; }
-      82% { opacity: 0.55; }
-      100% { transform: translateY(-96px) translateX(-8px); opacity: 0; }
+      0% { transform: translateY(24px) translateX(0px); opacity: 0; }
+      24% { opacity: 0.92; }
+      82% { opacity: 0.72; }
+      100% { transform: translateY(-122px) translateX(-10px); opacity: 0; }
     }
     @keyframes liveBlink {
-      0%, 100% { opacity: 0.38; transform: scale(0.84); }
-      45%, 55% { opacity: 1; transform: scale(1.14); }
+      0%, 100% { opacity: 0.30; transform: scale(0.78); }
+      45%, 55% { opacity: 1; transform: scale(1.22); }
     }
     @keyframes liveSonar {
-      0% { transform: scale(0.9); opacity: 0.88; }
-      75%, 100% { transform: scale(3.0); opacity: 0; }
+      0% { transform: scale(0.9); opacity: 0.92; }
+      80%, 100% { transform: scale(3.4); opacity: 0; }
     }
-    @keyframes pillShimmer {
-      0%, 100% { opacity: 0.82; }
-      50% { opacity: 1; }
-    }
-    .wave1 { animation: waveSlide1 7.6s linear infinite; }
-    .wave2 { animation: waveSlide2 10.4s linear infinite; }
-    .ambGlow { transform-origin: 690px 95px; animation: glowDrift 6.4s ease-in-out infinite; }
-    .orbitOuter { animation: ringSpinCW 22s linear infinite; }
-    .orbitInner { animation: ringSpinCCW 16s linear infinite; }
-    .haloPulse { animation: haloBreath 3.2s ease-in-out infinite; }
-    .emblem { animation: emblemFloat 3.8s ease-in-out infinite; }
-    .spark1 { animation: starTwinkle 2.6s ease-in-out infinite; }
-    .spark2 { animation: starTwinkle 2.2s ease-in-out 0.7s infinite; }
-    .spark3 { animation: starTwinkle 3.1s ease-in-out 1.3s infinite; }
-    .spark4 { animation: starTwinkle 2.8s ease-in-out 1.9s infinite; }
-    .b1 { animation: bubbleRise1 4.6s ease-in-out infinite; }
-    .b2 { animation: bubbleRise2 5.4s ease-in-out 1.2s infinite; }
-    .b3 { animation: bubbleRise1 4.2s ease-in-out 2.2s infinite; }
-    .b4 { animation: bubbleRise2 5.0s ease-in-out 0.6s infinite; }
-    .b5 { animation: bubbleRise1 5.8s ease-in-out 2.9s infinite; }
-    .liveDot { animation: liveBlink 1.8s ease-in-out infinite; }
-    .liveRing { animation: liveSonar 1.8s ease-out infinite; }
-    .pillText { animation: pillShimmer 3.6s ease-in-out infinite; }
-    @keyframes titleStarGlow {
-      0%, 100% { opacity: 0.36; transform: scale(0.8) rotate(0deg); }
-      50% { opacity: 1; transform: scale(1.2) rotate(14deg); }
-    }
-    .titleStar { animation: titleStarGlow 2.9s ease-in-out infinite; }
+    .wave1 { animation: waveSlide1 5.6s linear infinite; }
+    .wave2 { animation: waveSlide2 7.8s linear infinite; }
+    .shimmer { animation: shimmerSweep 6.4s ease-in-out infinite; }
+    .ambGlow { transform-origin: 690px 95px; animation: glowDrift 4.4s ease-in-out infinite; }
+    .orbitOuter { animation: ringSpinCW 13s linear infinite; }
+    .orbitInner { animation: ringSpinCCW 9.5s linear infinite; }
+    .haloRipple1 { animation: sonarHalo 2.8s ease-out infinite; }
+    .haloRipple2 { animation: sonarHalo 2.8s ease-out 1.4s infinite; }
+    .emblem { animation: emblemFloat 3.1s ease-in-out infinite; }
+    .spark1 { animation: starTwinkle 2.1s ease-in-out infinite; }
+    .spark2 { animation: starTwinkle 1.9s ease-in-out 0.6s infinite; }
+    .spark3 { animation: starTwinkle 2.5s ease-in-out 1.1s infinite; }
+    .spark4 { animation: starTwinkle 2.3s ease-in-out 1.5s infinite; }
+    .titleStar { animation: starTwinkle 2.4s ease-in-out infinite; }
+    .b1 { animation: bubbleRise1 3.8s ease-in-out infinite; }
+    .b2 { animation: bubbleRise2 4.5s ease-in-out 0.9s infinite; }
+    .b3 { animation: bubbleRise1 3.6s ease-in-out 1.7s infinite; }
+    .b4 { animation: bubbleRise2 4.2s ease-in-out 0.4s infinite; }
+    .b5 { animation: bubbleRise1 4.9s ease-in-out 2.3s infinite; }
+    .b6 { animation: bubbleRise2 4.0s ease-in-out 2.8s infinite; }
+    .liveDot { animation: liveBlink 1.5s ease-in-out infinite; }
+    .liveRing { animation: liveSonar 1.5s ease-out infinite; }
   </style>
   <defs>
     <linearGradient id="bgGradL" x1="0" y1="0" x2="840" y2="190" gradientUnits="userSpaceOnUse">
@@ -88,21 +88,22 @@
       <stop offset="100%" stop-color="#fae0ec"/>
     </linearGradient>
     <radialGradient id="glowAL" cx="18%" cy="22%" r="46%">
-      <stop offset="0%" stop-color="#a89ce0" stop-opacity="0.28"/>
+      <stop offset="0%" stop-color="#a89ce0" stop-opacity="0.38"/>
       <stop offset="100%" stop-color="#a89ce0" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glowBL" cx="82%" cy="56%" r="42%">
-      <stop offset="0%" stop-color="#6d85d6" stop-opacity="0.28"/>
+    <radialGradient id="glowBL" cx="82%" cy="52%" r="42%">
+      <stop offset="0%" stop-color="#6d85d6" stop-opacity="0.38"/>
       <stop offset="100%" stop-color="#6d85d6" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glowCL" cx="52%" cy="18%" r="36%">
-      <stop offset="0%" stop-color="#a89ce0" stop-opacity="0.16"/>
-      <stop offset="100%" stop-color="#a89ce0" stop-opacity="0"/>
-    </radialGradient>
+    <linearGradient id="shimmerGradL" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.36"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
     <linearGradient id="emblemGradL" x1="-48" y1="-48" x2="48" y2="48" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#f8fcff" stop-opacity="0.92"/>
-      <stop offset="55%" stop-color="#f3eefc" stop-opacity="0.92"/>
-      <stop offset="100%" stop-color="#fcf0f5" stop-opacity="0.92"/>
+      <stop offset="0%" stop-color="#f8fcff" stop-opacity="0.94"/>
+      <stop offset="55%" stop-color="#f3eefc" stop-opacity="0.94"/>
+      <stop offset="100%" stop-color="#fcf0f5" stop-opacity="0.94"/>
     </linearGradient>
     <linearGradient id="logoGradL" x1="-29" y1="-29" x2="29" y2="29" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#6d85d6"/>
@@ -118,45 +119,47 @@
     <rect width="840" height="190" fill="url(#bgGradL)"/>
     <rect width="840" height="190" fill="url(#glowAL)"/>
     <rect class="ambGlow" width="840" height="190" fill="url(#glowBL)"/>
-    <rect width="840" height="190" fill="url(#glowCL)"/>
+    <rect class="shimmer" x="0" y="-20" width="150" height="230" fill="url(#shimmerGradL)"/>
 
     <g>
-      <path class="wave1" d="M-840 144 Q-735 122 -630 144 T-420 144 T-210 144 T0 144 T210 144 T420 144 T630 144 T840 144 T1050 144 T1260 144 L1260 198 L-840 198 Z" fill="#ffffff" fill-opacity="0.48"/>
-      <path class="wave2" d="M-840 160 Q-735 180 -630 160 T-420 160 T-210 160 T0 160 T210 160 T420 160 T630 160 T840 160 T1050 160 T1260 160 L1260 198 L-840 198 Z" fill="#ffffff" fill-opacity="0.38"/>
+      <path class="wave1" d="M-840 142 Q-735 114 -630 142 T-420 142 T-210 142 T0 142 T210 142 T420 142 T630 142 T840 142 T1050 142 T1260 142 L1260 198 L-840 198 Z" fill="#ffffff" fill-opacity="0.62"/>
+      <path class="wave2" d="M-840 160 Q-735 186 -630 160 T-420 160 T-210 160 T0 160 T210 160 T420 160 T630 160 T840 160 T1050 160 T1260 160 L1260 198 L-840 198 Z" fill="#ffffff" fill-opacity="0.50"/>
     </g>
 
-    <g fill-opacity="0.22" stroke-width="1.2">
-      <circle class="b1" cx="566" cy="166" r="4.2" fill="#6ec4e8" stroke="#6ec4e8"/>
-      <circle class="b2" cx="614" cy="176" r="3.4" fill="#ef9db9" stroke="#ef9db9"/>
-      <circle class="b3" cx="766" cy="172" r="4.6" fill="#6ec4e8" stroke="#6ec4e8"/>
-      <circle class="b4" cx="798" cy="154" r="3.0" fill="#ef9db9" stroke="#ef9db9"/>
-      <circle class="b5" cx="520" cy="172" r="2.8" fill="#ef9db9" stroke="#ef9db9"/>
+    <g fill-opacity="0.34" stroke-width="1.4">
+      <circle class="b1" cx="556" cy="176" r="5.0" fill="#5ebce6" stroke="#5ebce6"/>
+      <circle class="b2" cx="606" cy="182" r="4.0" fill="#ee93b4" stroke="#ee93b4"/>
+      <circle class="b3" cx="766" cy="178" r="5.6" fill="#5ebce6" stroke="#5ebce6"/>
+      <circle class="b4" cx="802" cy="164" r="3.8" fill="#ee93b4" stroke="#ee93b4"/>
+      <circle class="b5" cx="508" cy="178" r="3.5" fill="#ee93b4" stroke="#ee93b4"/>
+      <circle class="b6" cx="642" cy="186" r="3.2" fill="#5ebce6" stroke="#5ebce6"/>
     </g>
 
-    <rect x="44" y="34" width="236" height="26" rx="13" fill="#ffffff" fill-opacity="0.78" stroke="#ffffff" stroke-opacity="0.95" stroke-width="1"/>
+    <rect x="44" y="34" width="236" height="26" rx="13" fill="#ffffff" fill-opacity="0.84" stroke="#ffffff" stroke-opacity="0.95" stroke-width="1"/>
     <g transform="translate(60, 47)">
-      <circle class="liveRing" cx="0" cy="0" r="3.2" fill="none" stroke="#5d77ab" stroke-width="1.4"/>
-      <circle class="liveDot" cx="0" cy="0" r="3.2" fill="#5d77ab"/>
+      <circle class="liveRing" cx="0" cy="0" r="3.3" fill="none" stroke="#5d77ab" stroke-width="1.5"/>
+      <circle class="liveDot" cx="0" cy="0" r="3.3" fill="#5d77ab"/>
     </g>
     <text class="pillText" x="72" y="51" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="1.1" fill="#5d77ab">EMPIRE OF CAVEINE  ·  V4.6.0</text>
 
     <text x="44" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="700" fill="#2c3e55">CaveineAI</text>
-    <g transform="translate(242, 85)"><path class="titleStar" d="M0 -9.0 L2.4 -2.4 L9.0 0 L2.4 2.4 L0 9.0 L-2.4 2.4 L-9.0 0 L-2.4 -2.4 Z" fill="#f099b8"/></g>
+    <g transform="translate(242, 85)"><path class="titleStar" d="M0 -9.5 L2.5 -2.5 L9.5 0 L2.5 2.5 L0 9.5 L-2.5 2.5 L-9.5 0 L-2.5 -2.5 Z" fill="#f099b8"/></g>
     <text x="45" y="128" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#51657e">Multimodal Assistant · Server Lore · Creative Suite</text>
     <text x="45" y="152" font-family="Georgia, 'Times New Roman', serif" font-size="12.5" font-style="italic" fill="#6f8096">"Thoughtful answers, soft creativity, synced across the realm."</text>
 
     <g transform="translate(690, 95)">
-      <circle class="orbitOuter" cx="0" cy="0" r="66" fill="#ffffff" fill-opacity="0.46" stroke="#c8d6f2" stroke-opacity="0.88" stroke-width="1.4" stroke-dasharray="5 7"/>
-      <circle class="orbitInner" cx="0" cy="0" r="56" fill="none" stroke="#f099b8" stroke-opacity="0.52" stroke-width="1.2" stroke-dasharray="22 26 8 30" stroke-linecap="round"/>
       <g class="emblem">
-        <circle class="haloPulse" cx="0" cy="0" r="48" fill="none" stroke="#65bee6" stroke-width="1.5"/>
-        <circle cx="0" cy="0" r="47" fill="url(#emblemGradL)" stroke="#ffffff" stroke-opacity="1" stroke-width="1.8"/>
-        <path d="M-5.08 -28.46Q-1.63 -29.00 1.99 -28.64Q5.62 -28.27 9.61 -26.82Q13.59 -25.38 13.78 -25.01Q13.96 -24.65 15.41 -23.93Q16.86 -23.20 17.40 -22.47Q17.94 -21.75 18.31 -21.75Q18.67 -21.75 21.21 -18.85Q23.74 -15.95 25.56 -11.96Q27.37 -7.97 27.91 -4.17Q28.46 -0.36 28.09 3.08Q27.73 6.52 26.28 10.33Q24.83 14.14 24.47 14.32Q24.11 14.50 23.56 15.77Q23.02 17.04 22.29 17.58Q21.57 18.12 21.57 18.49Q21.57 18.85 19.94 20.48Q18.31 22.11 17.94 22.11Q17.58 22.11 15.59 23.74Q13.59 25.38 9.79 26.82Q5.98 28.27 2.17 28.64Q-1.63 29.00 -5.08 28.46Q-8.52 27.91 -11.96 26.46Q-15.41 25.01 -16.86 23.74Q-18.31 22.47 -18.67 22.47Q-19.03 22.47 -21.21 20.30Q-23.38 18.12 -25.74 13.78Q-28.09 9.42 -27.91 9.06Q-27.73 8.70 -27.55 9.42Q-27.37 10.15 -25.92 11.96Q-24.47 13.78 -21.02 16.13Q-17.58 18.49 -15.04 19.21Q-12.51 19.94 -9.42 20.12Q-6.34 20.30 -4.35 19.94Q-2.36 19.57 0.36 18.49Q3.08 17.40 4.53 16.13Q5.98 14.86 6.34 14.86Q6.71 14.86 8.70 12.51Q10.69 10.15 11.60 8.34Q12.51 6.52 13.05 4.35Q13.59 2.17 13.41 -1.45Q13.23 -5.08 12.51 -7.25Q11.78 -9.42 11.42 -9.61Q11.06 -9.79 10.51 -11.06Q9.97 -12.32 8.16 -14.32Q6.34 -16.31 5.98 -16.31Q5.62 -16.31 4.71 -17.22Q3.81 -18.12 0.18 -19.57Q-3.44 -21.02 -7.43 -21.21Q-11.42 -21.39 -13.23 -21.02Q-15.04 -20.66 -17.22 -19.76Q-19.39 -18.85 -19.57 -18.49Q-19.76 -18.12 -21.21 -17.40Q-22.66 -16.68 -24.29 -15.04Q-25.92 -13.41 -25.74 -14.14Q-25.56 -14.86 -24.29 -16.31Q-23.02 -17.76 -23.02 -18.12Q-23.02 -18.49 -21.02 -20.48Q-19.03 -22.47 -18.67 -22.47Q-18.31 -22.47 -16.86 -23.74Q-15.41 -25.01 -11.96 -26.46Q-8.52 -27.91 -5.08 -28.46Z M-11.96 -18.67Q-9.61 -19.21 -7.07 -19.21Q-4.53 -19.21 -1.81 -18.49Q0.91 -17.76 2.90 -16.68Q4.89 -15.59 6.34 -14.14Q7.79 -12.69 6.52 -13.41Q5.26 -14.14 3.08 -14.68Q0.91 -15.22 -2.17 -14.86Q-5.26 -14.50 -7.07 -13.59Q-8.88 -12.69 -10.88 -10.51Q-12.87 -8.34 -13.78 -5.80Q-14.68 -3.26 -14.68 -1.27Q-14.68 0.72 -13.78 3.26Q-12.87 5.80 -11.06 7.79Q-9.24 9.79 -6.52 11.06Q-3.81 12.32 -0.54 12.32Q2.72 12.32 4.71 11.60Q6.71 10.88 7.43 10.15Q8.16 9.42 8.88 8.88Q9.61 8.34 9.61 8.88Q9.61 9.42 7.61 11.60Q5.62 13.78 3.08 15.22Q0.54 16.68 -1.45 17.22Q-3.44 17.76 -7.25 17.76Q-11.06 17.76 -13.41 17.04Q-15.77 16.31 -17.40 15.41Q-19.03 14.50 -20.84 12.87Q-22.66 11.24 -22.66 10.88Q-22.66 10.51 -23.56 9.61Q-24.47 8.70 -25.56 5.80Q-26.64 2.90 -26.82 0.54Q-27.01 -1.81 -26.64 -3.81Q-26.28 -5.80 -25.19 -8.16Q-24.11 -10.51 -21.39 -13.23Q-18.67 -15.95 -16.49 -17.04Q-14.32 -18.12 -11.96 -18.67Z M-3.44 -12.14Q-0.91 -13.05 1.09 -12.87Q3.08 -12.69 5.26 -11.78Q7.43 -10.88 9.24 -8.88Q11.06 -6.89 11.60 -5.26Q12.14 -3.62 12.14 -1.09Q12.14 1.45 11.24 3.44Q10.33 5.44 8.52 7.07Q6.71 8.70 4.17 9.42Q1.63 10.15 -0.36 10.15Q-2.36 10.15 -4.53 9.24Q-6.71 8.34 -8.16 6.89Q-9.61 5.44 -10.51 3.44Q-11.42 1.45 -11.42 -1.27Q-11.42 -3.99 -10.51 -5.98Q-9.61 -7.97 -7.79 -9.61Q-5.98 -11.24 -3.44 -12.14Z" fill="url(#logoGradL)" fill-rule="evenodd" stroke="#ffffff" stroke-opacity="0.62" stroke-width="0.95"/>
+      <circle class="haloRipple1" cx="0" cy="0" r="48" fill="none" stroke="#6d85d6" stroke-width="1.5"/>
+      <circle class="haloRipple2" cx="0" cy="0" r="48" fill="none" stroke="#e6d2ab" stroke-width="1.3"/>
+      <circle class="orbitOuter" cx="0" cy="0" r="66" fill="#ffffff" fill-opacity="0.52" stroke="#c8d6f2" stroke-opacity="0.95" stroke-width="1.6" stroke-dasharray="6 7"/>
+      <circle class="orbitInner" cx="0" cy="0" r="56" fill="none" stroke="#f099b8" stroke-opacity="0.72" stroke-width="1.5" stroke-dasharray="22 24 8 26" stroke-linecap="round"/>
+      <circle cx="0" cy="0" r="47" fill="url(#emblemGradL)" stroke="#ffffff" stroke-opacity="1" stroke-width="2.0"/>
+        <path d="M-5.08 -28.46Q-1.63 -29.00 1.99 -28.64Q5.62 -28.27 9.61 -26.82Q13.59 -25.38 13.78 -25.01Q13.96 -24.65 15.41 -23.93Q16.86 -23.20 17.40 -22.47Q17.94 -21.75 18.31 -21.75Q18.67 -21.75 21.21 -18.85Q23.74 -15.95 25.56 -11.96Q27.37 -7.97 27.91 -4.17Q28.46 -0.36 28.09 3.08Q27.73 6.52 26.28 10.33Q24.83 14.14 24.47 14.32Q24.11 14.50 23.56 15.77Q23.02 17.04 22.29 17.58Q21.57 18.12 21.57 18.49Q21.57 18.85 19.94 20.48Q18.31 22.11 17.94 22.11Q17.58 22.11 15.59 23.74Q13.59 25.38 9.79 26.82Q5.98 28.27 2.17 28.64Q-1.63 29.00 -5.08 28.46Q-8.52 27.91 -11.96 26.46Q-15.41 25.01 -16.86 23.74Q-18.31 22.47 -18.67 22.47Q-19.03 22.47 -21.21 20.30Q-23.38 18.12 -25.74 13.78Q-28.09 9.42 -27.91 9.06Q-27.73 8.70 -27.55 9.42Q-27.37 10.15 -25.92 11.96Q-24.47 13.78 -21.02 16.13Q-17.58 18.49 -15.04 19.21Q-12.51 19.94 -9.42 20.12Q-6.34 20.30 -4.35 19.94Q-2.36 19.57 0.36 18.49Q3.08 17.40 4.53 16.13Q5.98 14.86 6.34 14.86Q6.71 14.86 8.70 12.51Q10.69 10.15 11.60 8.34Q12.51 6.52 13.05 4.35Q13.59 2.17 13.41 -1.45Q13.23 -5.08 12.51 -7.25Q11.78 -9.42 11.42 -9.61Q11.06 -9.79 10.51 -11.06Q9.97 -12.32 8.16 -14.32Q6.34 -16.31 5.98 -16.31Q5.62 -16.31 4.71 -17.22Q3.81 -18.12 0.18 -19.57Q-3.44 -21.02 -7.43 -21.21Q-11.42 -21.39 -13.23 -21.02Q-15.04 -20.66 -17.22 -19.76Q-19.39 -18.85 -19.57 -18.49Q-19.76 -18.12 -21.21 -17.40Q-22.66 -16.68 -24.29 -15.04Q-25.92 -13.41 -25.74 -14.14Q-25.56 -14.86 -24.29 -16.31Q-23.02 -17.76 -23.02 -18.12Q-23.02 -18.49 -21.02 -20.48Q-19.03 -22.47 -18.67 -22.47Q-18.31 -22.47 -16.86 -23.74Q-15.41 -25.01 -11.96 -26.46Q-8.52 -27.91 -5.08 -28.46Z M-11.96 -18.67Q-9.61 -19.21 -7.07 -19.21Q-4.53 -19.21 -1.81 -18.49Q0.91 -17.76 2.90 -16.68Q4.89 -15.59 6.34 -14.14Q7.79 -12.69 6.52 -13.41Q5.26 -14.14 3.08 -14.68Q0.91 -15.22 -2.17 -14.86Q-5.26 -14.50 -7.07 -13.59Q-8.88 -12.69 -10.88 -10.51Q-12.87 -8.34 -13.78 -5.80Q-14.68 -3.26 -14.68 -1.27Q-14.68 0.72 -13.78 3.26Q-12.87 5.80 -11.06 7.79Q-9.24 9.79 -6.52 11.06Q-3.81 12.32 -0.54 12.32Q2.72 12.32 4.71 11.60Q6.71 10.88 7.43 10.15Q8.16 9.42 8.88 8.88Q9.61 8.34 9.61 8.88Q9.61 9.42 7.61 11.60Q5.62 13.78 3.08 15.22Q0.54 16.68 -1.45 17.22Q-3.44 17.76 -7.25 17.76Q-11.06 17.76 -13.41 17.04Q-15.77 16.31 -17.40 15.41Q-19.03 14.50 -20.84 12.87Q-22.66 11.24 -22.66 10.88Q-22.66 10.51 -23.56 9.61Q-24.47 8.70 -25.56 5.80Q-26.64 2.90 -26.82 0.54Q-27.01 -1.81 -26.64 -3.81Q-26.28 -5.80 -25.19 -8.16Q-24.11 -10.51 -21.39 -13.23Q-18.67 -15.95 -16.49 -17.04Q-14.32 -18.12 -11.96 -18.67Z M-3.44 -12.14Q-0.91 -13.05 1.09 -12.87Q3.08 -12.69 5.26 -11.78Q7.43 -10.88 9.24 -8.88Q11.06 -6.89 11.60 -5.26Q12.14 -3.62 12.14 -1.09Q12.14 1.45 11.24 3.44Q10.33 5.44 8.52 7.07Q6.71 8.70 4.17 9.42Q1.63 10.15 -0.36 10.15Q-2.36 10.15 -4.53 9.24Q-6.71 8.34 -8.16 6.89Q-9.61 5.44 -10.51 3.44Q-11.42 1.45 -11.42 -1.27Q-11.42 -3.99 -10.51 -5.98Q-9.61 -7.97 -7.79 -9.61Q-5.98 -11.24 -3.44 -12.14Z" fill="url(#logoGradL)" fill-rule="evenodd" stroke="#ffffff" stroke-opacity="0.65" stroke-width="0.95"/>
       </g>
-      <g transform="translate(-58, -32)"><path class="spark1" d="M0 -7.5 L2.0 -2.0 L7.5 0 L2.0 2.0 L0 7.5 L-2.0 2.0 L-7.5 0 L-2.0 -2.0 Z" fill="#f099b8"/></g>
-      <g transform="translate(56, -34)"><path class="spark2" d="M0 -6.2 L1.7 -1.7 L6.2 0 L1.7 1.7 L0 6.2 L-1.7 1.7 L-6.2 0 L-1.7 -1.7 Z" fill="#65bee6"/></g>
-      <g transform="translate(54, 40)"><path class="spark3" d="M0 -5.6 L1.5 -1.5 L5.6 0 L1.5 1.5 L0 5.6 L-1.5 1.5 L-5.6 0 L-1.5 -1.5 Z" fill="#5d77ab"/></g>
-      <g transform="translate(-60, 34)"><path class="spark4" d="M0 -4.8 L1.3 -1.3 L4.8 0 L1.3 1.3 L0 4.8 L-1.3 1.3 L-4.8 0 L-1.3 -1.3 Z" fill="#65bee6"/></g>
+      <g transform="translate(-60, -34)"><path class="spark1" d="M0 -8.5 L2.2 -2.2 L8.5 0 L2.2 2.2 L0 8.5 L-2.2 2.2 L-8.5 0 L-2.2 -2.2 Z" fill="#f099b8"/></g>
+      <g transform="translate(58, -36)"><path class="spark2" d="M0 -7.0 L1.9 -1.9 L7.0 0 L1.9 1.9 L0 7.0 L-1.9 1.9 L-7.0 0 L-1.9 -1.9 Z" fill="#5ab6e3"/></g>
+      <g transform="translate(56, 42)"><path class="spark3" d="M0 -6.4 L1.7 -1.7 L6.4 0 L1.7 1.7 L0 6.4 L-1.7 1.7 L-6.4 0 L-1.7 -1.7 Z" fill="#5d77ab"/></g>
+      <g transform="translate(-62, 36)"><path class="spark4" d="M0 -5.5 L1.5 -1.5 L5.5 0 L1.5 1.5 L0 5.5 L-1.5 1.5 L-5.5 0 L-1.5 -1.5 Z" fill="#5ab6e3"/></g>
     </g>
   </g>
   <rect x="0.75" y="0.75" width="838.5" height="188.5" rx="22" stroke="#dce7f2" stroke-width="1.5"/>
