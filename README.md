@@ -8,7 +8,7 @@
 <p align="center">
   <strong>CaveineAI</strong> adalah asisten kecerdasan buatan terpadu yang memadukan percakapan multimodal, pengetahuan resmi server, dan kreasi konten di <strong>Empire of Caveine</strong>.<br/>
   <em>Thoughtful answers, soft creativity, synced across the realm.</em> 🫧<br/>
-  <sub>🔒 <a href="https://bit.ly/4xbtZru">Privacy Policy</a> · Empire of Caveine · Private Showcase</sub>
+  <sub>🔒 <a href="https://bit.ly/4xbtZru">Privacy Policy</a> · Empire of Caveine · Closed-Source Showcase</sub>
 </p>
 
 <p align="center">
@@ -68,5 +68,5 @@
 </details>
 
 <p align="center">
-  <sub>made with calm tides &amp; pastel dreams · <a href="https://bit.ly/4xbtZru">Privacy Policy</a> · <strong>Empire of Caveine</strong> · Private Showcase by <strong>Minits</strong></sub>
+  <sub>made with calm tides &amp; pastel dreams · <a href="https://bit.ly/4xbtZru">Privacy Policy</a> · <strong>Empire of Caveine</strong> · Closed-Source Showcase by <strong>Minits</strong></sub>
 </p>
