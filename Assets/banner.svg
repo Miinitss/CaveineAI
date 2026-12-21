@@ -75,6 +75,11 @@
     .liveDot { animation: liveBlink 1.8s ease-in-out infinite; }
     .liveRing { animation: liveSonar 1.8s ease-out infinite; }
     .pillText { animation: pillShimmer 3.6s ease-in-out infinite; }
+    @keyframes titleStarGlow {
+      0%, 100% { opacity: 0.36; transform: scale(0.8) rotate(0deg); }
+      50% { opacity: 1; transform: scale(1.2) rotate(14deg); }
+    }
+    .titleStar { animation: titleStarGlow 2.9s ease-in-out infinite; }
   </style>
   <defs>
     <linearGradient id="bgGradL" x1="0" y1="0" x2="840" y2="190" gradientUnits="userSpaceOnUse">
@@ -135,7 +140,8 @@
     </g>
     <text class="pillText" x="72" y="51" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="1.1" fill="#5d77ab">EMPIRE OF CAVEINE  ·  V4.6.0</text>
 
-    <text x="44" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="700" fill="#2c3e55">CaveineAI <tspan fill="#f099b8" font-size="20" dy="-6">✦</tspan></text>
+    <text x="44" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="700" fill="#2c3e55">CaveineAI</text>
+    <g transform="translate(242, 85)"><path class="titleStar" d="M0 -9.0 L2.4 -2.4 L9.0 0 L2.4 2.4 L0 9.0 L-2.4 2.4 L-9.0 0 L-2.4 -2.4 Z" fill="#f099b8"/></g>
     <text x="45" y="128" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#51657e">Multimodal Assistant · Server Lore · Creative Suite</text>
     <text x="45" y="152" font-family="Georgia, 'Times New Roman', serif" font-size="12.5" font-style="italic" fill="#6f8096">"Thoughtful answers, soft creativity, synced across the realm."</text>
 
