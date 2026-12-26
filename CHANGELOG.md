@@ -7,6 +7,15 @@
 
 
 
+
+## Seri 4.7
+> Pembaruan seri 4.7.
+
+### 4.7.0 · 26 Des 2026
+Kesiapan sinkronisasi status modul dari portal web.
+
+**✨ Fitur Baru (1)**
+- Menyiapkan pembacaan status modul terbaru dari portal web secara berkala.
 ## Seri 4.6
 > Pembaruan seri 4.6.
 
