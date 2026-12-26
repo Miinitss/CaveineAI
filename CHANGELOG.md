@@ -10,6 +10,19 @@
 ## Seri 4.6
 > Pembaruan seri 4.6.
 
+
+
+### 4.6.2 · 25 Des 2026
+Pembaruan v4.6.2 untuk peningkatan fitur dan stabilitas.
+
+**🐞 Perbaikan & Peningkatan (2)**
+- Penyelarasan pembatasan akses AI dari putusan moderasi kini terikat ketat hanya pada server utama agar tidak tercampur dengan ruang uji
+- Potongan pesan pada catatan pemeriksaan keamanan kini otomatis dibersihkan secara berkala mengikuti masa simpan privasi yang berlaku
+### 4.6.1 · 23 Des 2026
+Pembaruan v4.6.1 untuk peningkatan fitur dan stabilitas.
+
+**🐞 Perbaikan & Peningkatan (1)**
+- Memastikan riwayat peringatan publik hanya menampilkan data server utama
 ### 4.6.0 · 21 Des 2026
 Pembaruan v4.6.0 untuk peningkatan fitur dan stabilitas.
 

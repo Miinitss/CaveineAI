@@ -140,7 +140,7 @@
       <circle class="liveRing" cx="0" cy="0" r="3.3" fill="none" stroke="#5d77ab" stroke-width="1.5"/>
       <circle class="liveDot" cx="0" cy="0" r="3.3" fill="#5d77ab"/>
     </g>
-    <text class="pillText" x="72" y="51" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="1.1" fill="#5d77ab">EMPIRE OF CAVEINE  ·  V4.6.0</text>
+    <text class="pillText" x="72" y="51" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="1.1" fill="#5d77ab">EMPIRE OF CAVEINE  ·  V4.6.2</text>
 
     <text x="44" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="700" fill="#2c3e55">CaveineAI</text>
     <g transform="translate(242, 85)"><path class="titleStar" d="M0 -9.5 L2.5 -2.5 L9.5 0 L2.5 2.5 L0 9.5 L-2.5 2.5 L-9.5 0 L-2.5 -2.5 Z" fill="#f099b8"/></g>
