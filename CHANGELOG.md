@@ -8,6 +8,24 @@
 
 
 
+
+
+## Seri 4.9
+> Pembaruan seri 4.9.
+
+### 4.9.0 · 26 Des 2026
+Pembaruan v4.9.0 untuk peningkatan fitur dan stabilitas.
+
+**✨ Fitur Baru (1)**
+- Batas pemakaian harian untuk `/gambar`, `/video`, `/music`, dan `/dokumen` sekarang langsung mengikuti pengaturan kuota per kelompok role dari panel web.
+## Seri 4.8
+> Pembaruan seri 4.8.
+
+### 4.8.0 · 26 Des 2026
+Pembaruan v4.8.0 untuk peningkatan fitur dan stabilitas.
+
+**✨ Fitur Baru (1)**
+- Menyambungkan kuota harian media per fitur dan kelompok role dari situs langsung ke `CaveineAI`.
 ## Seri 4.7
 > Pembaruan seri 4.7.
 
@@ -133,7 +151,7 @@ Rilis perdana CaveineAI v4.0.0 dengan kemampuan visual tabel dan rumus matematik
 - Menambahkan Mesin Gambar Tabel Rapi otomatis setiap kali CaveineAI menyajikan tabel perbandingan, jadwal, atau ringkasan data
 - Menambahkan Mesin Render Rumus LaTeX beresolusi tinggi untuk persamaan matematika kompleks (pecahan bertingkat, integral, matriks, sigma), sementara hitungan sederhana tetap tampil ringkas dalam teks Unicode
 - Menambahkan Ingatan Pribadi Lintas Bot (`Primary` ↔ `Second` ↔ `Third`) hingga 14 hari sehingga obrolan tetap nyambung meski berpindah channel atau bot
-- Menambahkan Pencarian Gambar SFW Multi-Sumber anti-duplikat serta format tautan Discord Markdown yang rapi di setiap respon
+- Menambahkan Pencarian Gambar SFW Multi-Sumber anti-duplikat serta format tautan Discord yang rapi di setiap balasan
 - Menambahkan Pencarian Aturan PAK & KHK Presisi hingga tingkat Ayat, Huruf, dan rujukan pasal terkait secara otomatis
 - Menambahkan Daftar Pengurus & Purna Tugas Live serta ringkasan topik anonim channel publik yang aman dan menghormati privasi
 - Menambahkan Action Bar Interaktif (`Regenerate` dengan variasi baru, `Ringkas`, `Terjemahkan`, `Hapus`) serta pengiriman file otomatis untuk kode program panjang
@@ -145,7 +163,7 @@ Rilis perdana CaveineAI v4.0.0 dengan kemampuan visual tabel dan rumus matematik
 - Memperbaiki kebocoran catatan internal sistem agar tidak pernah muncul ke obrolan warga
 - Memperbaiki halusinasi tautan GIF/sumber, halusinasi riwayat lama, serta menjaga konsistensi persona CaveineAI
 - Memperkuat keamanan pembacaan tautan web eksternal dari situs berbahaya atau tidak pantas
-- Memperbaiki duplikasi label channel saat menyebut channel server dan menyempurnakan format Discord Markdown (`#`–`###`, subtext, spoiler, kutipan)
+- Memperbaiki duplikasi label saluran saat menyebut saluran server dan menyempurnakan tampilan teks Discord (judul, teks kecil, spoiler, dan kutipan)
 - Memperbaiki fitur `Regenerate` agar menghasilkan variasi jawaban baru tanpa menganggap user bertanya dua kali
 - Memastikan pembatalan respon dan pengiriman pesan tetap aman jika pesan pemicu terhapus lebih dulu
 
