@@ -4,6 +4,13 @@
 ## Seri 1.6
 > Pembaruan seri 1.6.
 
+
+### 1.6.1 · 29 Des 2026
+Pembaruan v1.6.1 untuk peningkatan fitur dan stabilitas.
+
+**🐞 Perbaikan & Peningkatan (2)**
+- Menambahkan pemrosesan tugas pengaturan langsung dari halaman web serta memastikan perubahan selama CaveineAI istirahat tetap tersinkron saat aktif kembali
+- Mempercepat pembukaan formulir tambah dan ubah catatan pribadi agar langsung muncul saat dipilih
 ### 1.6.0 · 26 Des 2026
 Pembaruan v1.6.0 untuk peningkatan fitur dan stabilitas.
 
@@ -117,7 +124,7 @@ Pembaruan v1.1.0 untuk peningkatan fitur dan stabilitas.
 - Menambahkan Pencarian Aturan PAK & KHK Presisi hingga tingkat Ayat, Huruf, dan rujukan pasal terkait secara otomatis
 - Menambahkan Daftar Pengurus & Purna Tugas Live serta ringkasan topik anonim channel publik yang aman dan menghormati privasi
 - Menambahkan Action Bar Interaktif (`Regenerate` dengan variasi baru, `Ringkas`, `Terjemahkan`, `Hapus`) serta pengiriman file otomatis untuk kode program panjang
-- Menambahkan sistem Pembuatan Dokumen (`DOCX`, `PPTX`, `XLSX`, `PDF`), perintah `/ai insight` khusus Staff, `/ai health` untuk Admin, dan `/quota` untuk warga
+- Menambahkan sistem pembuatan dokumen presentasi, lembar kerja, tulisan, serta berkas siap cetak, dan perintah `/ai insight`, `/ai health`, serta `/quota`
 - Menambahkan perintah `/changelog` untuk melihat riwayat pembaruan CaveineAI langsung dari Discord
 - Menambahkan sistem pengaman otomatis yang memberi hingga 2 kali peringatan sebelum membatasi sementara akses CaveineAI jika pelanggaran terus diulang
 - Menambahkan catatan laporan pelanggaran otomatis ke saluran khusus pengurus serta perintah `/guard` untuk peninjauan, reset peringatan, dan pemulihan ingatan
