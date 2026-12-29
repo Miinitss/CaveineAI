@@ -1,6 +1,18 @@
 # Changelog — CaveineAI (`Primary`, `Second`, `Third`)
 
 
+
+## Seri 1.7
+> Pembaruan seri 1.7.
+
+### 1.7.0 · 30 Des 2026
+Pembaruan v1.7.0 untuk peningkatan fitur dan stabilitas.
+
+**✨ Fitur Baru (1)**
+- Daftar channel di panel pengaturan CaveineAI kini menyesuaikan akses asli agar pilihan lebih akurat.
+
+**🐞 Perbaikan & Peningkatan (1)**
+- Menyempurnakan penerapan pemblokiran sementara, batas masa simpan memori, penyegaran panduan aturan, serta pengaturan kuota media harian.
 ## Seri 1.6
 > Pembaruan seri 1.6.
 
