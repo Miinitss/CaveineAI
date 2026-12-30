@@ -6,6 +6,12 @@
 > Pembaruan seri 1.7.
 
 
+
+### 1.7.2 · 30 Des 2026
+Pembaruan v1.7.2 untuk peningkatan fitur dan stabilitas.
+
+**🐞 Perbaikan & Peningkatan (1)**
+- Memindahkan satu mantan Diplomat dari daftar pengurus aktif ke arsip Purna Tugas agar jawaban direktori staf tetap sesuai kondisi terbaru.
 ### 1.7.1 · 30 Des 2026
 Pembaruan v1.7.1 untuk peningkatan fitur dan stabilitas.
 
