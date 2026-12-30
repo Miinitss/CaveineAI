@@ -5,6 +5,12 @@
 ## Seri 1.7
 > Pembaruan seri 1.7.
 
+
+### 1.7.1 · 30 Des 2026
+Pembaruan v1.7.1 untuk peningkatan fitur dan stabilitas.
+
+**🐞 Perbaikan & Peningkatan (1)**
+- Memperbarui catatan enam alumni pengurus beserta jabatan sebelumnya agar jawaban direktori staf selalu tepat.
 ### 1.7.0 · 30 Des 2026
 Pembaruan v1.7.0 untuk peningkatan fitur dan stabilitas.
 
