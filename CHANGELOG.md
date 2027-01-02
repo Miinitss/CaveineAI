@@ -2,6 +2,99 @@
 
 
 
+
+
+
+
+
+
+
+## Seri 2.3
+> Pembaruan seri 2.3.
+
+
+
+
+### 2.3.3 · 2 Jan 2027
+Penyempurnaan keandalan asisten hukum pada halaman peraturan.
+
+**🐞 Perbaikan & Peningkatan (2)**
+- Meningkatkan kestabilan jawaban asisten hukum saat pertanyaan pertama dikirim maupun ketika pasal yang dibahas saling merujuk ke pasal lain.
+- Memperbaiki pemeriksaan otomatis jawaban agar asisten tidak mudah menolak pertanyaan yang masih berkaitan langsung dengan isi peraturan resmi.
+### 2.3.2 · 31 Des 2026
+Pembaruan v2.3.2 untuk peningkatan fitur dan stabilitas.
+
+**🐞 Perbaikan & Peningkatan (1)**
+- Memisahkan instruksi penerjemah catatan rilis Bahasa Inggris agar hasil terjemahan changelog otomatis tersimpan tanpa gagal baca.
+### 2.3.1 · 31 Des 2026
+Pembaruan v2.3.1 untuk peningkatan fitur dan stabilitas.
+
+**🐞 Perbaikan & Peningkatan (1)**
+- Memperbaiki alamat catatan rilis publik `CaveineAI` serta memproses terjemahan changelog Bahasa Inggris secara bertahap dan menyeluruh.
+### 2.3.0 · 31 Des 2026
+Pembaruan v2.3.0 untuk peningkatan fitur dan stabilitas.
+
+**✨ Fitur Baru (1)**
+- Asisten Hukum AI kini lebih nyambung saat diajak diskusi lanjutan dengan peta pasal lengkap, gaya bahasa santai yang ramah, serta membedakan sapaan Gubernur Jenderal dan Kaisar.
+## Seri 2.2
+> Pembaruan seri 2.2.
+
+### 2.2.0 · 31 Des 2026
+Pembaruan v2.2.0 untuk peningkatan fitur dan stabilitas.
+
+**✨ Fitur Baru (1)**
+- Asisten Hukum AI kini mengenali jabatan penanya dan mengingat lebih banyak giliran percakapan, serta menerjemahkan catatan pembaruan publik ke Bahasa Inggris secara otomatis di latar belakang.
+## Seri 2.1
+> Pembaruan seri 2.1.
+
+
+
+
+### 2.1.3 · 31 Des 2026
+Pembaruan v2.1.3 untuk peningkatan fitur dan stabilitas.
+
+**🐞 Perbaikan & Peningkatan (1)**
+- Memperjelas pemisahan saat warga menanyakan huruf tertentu pada suatu pasal agar tidak tertukar dengan pasal rujukan lain.
+### 2.1.2 · 31 Des 2026
+Pembaruan v2.1.2 untuk peningkatan fitur dan stabilitas.
+
+**🐞 Perbaikan & Peningkatan (1)**
+- Asisten Hukum AI kini lebih memahami pertanyaan sehari-hari terkait aturan `PAK` dan `KHK` tanpa menolak pertanyaan lanjutan, serta merapikan penulisan rujukan ayat dan huruf.
+### 2.1.1 · 31 Des 2026
+Pembaruan v2.1.1 untuk peningkatan fitur dan stabilitas.
+
+**🐞 Perbaikan & Peningkatan (1)**
+- Memisahkan langkah simpan jawaban dan pembaruan waktu percakapan agar balasan Asisten Hukum AI tetap aman tersimpan di riwayat akun.
+### 2.1.0 · 31 Des 2026
+Pembaruan v2.1.0 untuk peningkatan fitur dan stabilitas.
+
+**✨ Fitur Baru (1)**
+- Penjelasan bahasa awam per pasal dalam Bahasa Indonesia dan Bahasa Inggris kini disiapkan bertahap di latar belakang saat antrean sepi sehingga langsung tersedia untuk semua warga.
+## Seri 2.0
+> Pembaruan seri 2.0.
+
+### 2.0.0 · 31 Des 2026
+Pembaruan v2.0.0 untuk peningkatan fitur dan stabilitas.
+
+**✨ Fitur Baru (2)**
+- Asisten tanya jawab hukum di web kini dapat memahami pertanyaan lanjutan dalam percakapan privat tiap akun sambil tetap menyimpan penjelasan bahasa awam bersama agar bisa langsung dibaca semua warga.
+- Penjelasan bahasa awam per pasal kini sekaligus dibuat dalam Bahasa Indonesia dan Bahasa Inggris dalam satu proses sehingga lebih hemat dan otomatis menyesuaikan pilihan bahasa pengguna.
+## Seri 1.9
+> Pembaruan seri 1.9.
+
+### 1.9.0 · 31 Des 2026
+Pembaruan v1.9.0 untuk peningkatan fitur dan stabilitas.
+
+**✨ Fitur Baru (1)**
+- Menambahkan dukungan pembacaan aturan resmi PAK dan KHK yang selaras dengan halaman hukum web serta layanan penjelasan singkat ramah warga.
+## Seri 1.8
+> Pembaruan seri 1.8.
+
+### 1.8.0 · 30 Des 2026
+Pembaruan v1.8.0 untuk peningkatan fitur dan stabilitas.
+
+**✨ Fitur Baru (1)**
+- Menambahkan dukungan ringkasan dan bahan pertimbangan awal otomatis untuk pendaftaran staf baru di panel pengurus, tanpa mengganggu layanan ngobrol harian
 ## Seri 1.7
 > Pembaruan seri 1.7.
 
